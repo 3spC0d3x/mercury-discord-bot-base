@@ -1,0 +1,16 @@
+{
+  "name": "mercury-discord-bot-base",
+  "version": "1.0.0",
+  "description": "Base limpia para un bot de Discord con bienvenida y panel de estado.",
+  "type": "module",
+  "engines": { "node": ">=20.6.0" },
+  "scripts": {
+    "start": "node --env-file=.env src/index.js",
+    "deploy": "node --env-file=.env src/deploy-commands.js",
+    "watchdog": "node --env-file=.env src/watchdog.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "discord.js": "^14.27.0"
+  }
+}
