@@ -84,7 +84,7 @@ data/                  Configuración local generada al ejecutar (ignorada por G
 npm test
 ```
 
-Comprueban los comandos (nombres válidos para Discord y permisos), la lectura de `.env` (errores claros si falta algo) y el guardado de datos. Se ejecutan solos en GitHub Actions con cada cambio, en Node 20 y 22.
+Comprueban los comandos (nombres válidos para Discord y permisos), la lectura de `.env` (errores claros si falta algo) y el guardado de datos. Se ejecutan solos en GitHub Actions con cada cambio, en Node 20 y 22. Historial de versiones en [CHANGELOG.md](CHANGELOG.md).
 
 ## Seguridad
 
