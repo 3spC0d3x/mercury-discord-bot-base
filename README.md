@@ -1,8 +1,22 @@
 # ☿ Mercury — Discord Bot Base
 
+[![CI](https://github.com/3spC0d3x/mercury-discord-bot-base/actions/workflows/ci.yml/badge.svg)](https://github.com/3spC0d3x/mercury-discord-bot-base/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/3spC0d3x/mercury-discord-bot-base?color=a855f7)](https://github.com/3spC0d3x/mercury-discord-bot-base/releases)
+![Node](https://img.shields.io/badge/node-%E2%89%A520.6-339933?logo=node.js&logoColor=white)
+[![Licencia](https://img.shields.io/badge/licencia-MIT-f5e642)](LICENSE)
+
 Plantilla limpia para crear un bot de Discord en JavaScript. Incluye una bienvenida personalizada y un panel de estado público con estilo cyberpunk morado, amarillo, verde y rojo.
 
 No contiene tokens, IDs de servidores, mensajes privados ni datos del creador.
+
+## Cómo se usa
+
+1. `npm install` (o doble clic en `INSTALAR.cmd`).
+2. Copia `.env.example` a `.env` y pon el token, el ID de la aplicación y el de tu servidor.
+3. `npm run deploy` una vez para registrar los comandos.
+4. `npm start` (o `INICIAR.cmd`) y, en Discord, `/configurar estado` y `/configurar bienvenida`.
+
+Los pasos detallados están en [Instalación](#instalación).
 
 ## Qué incluye
 
@@ -63,6 +77,14 @@ src/
   config.js            Lectura segura de configuración
 data/                  Configuración local generada al ejecutar (ignorada por Git)
 ```
+
+## Tests
+
+```bash
+npm test
+```
+
+Comprueban los comandos (nombres válidos para Discord y permisos), la lectura de `.env` (errores claros si falta algo) y el guardado de datos. Se ejecutan solos en GitHub Actions con cada cambio, en Node 20 y 22.
 
 ## Seguridad
 
