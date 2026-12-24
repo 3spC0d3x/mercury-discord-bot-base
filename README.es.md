@@ -1,10 +1,15 @@
-# ☿ Mercury — Discord Bot Base
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/banner-movil.es.svg">
+    <img src="assets/banner.es.svg" alt="Mercury, base para bots de Discord" width="100%">
+  </picture>
+</p>
 
-[![CI](https://github.com/3spC0d3x/mercury-discord-bot-base/actions/workflows/ci.yml/badge.svg)](https://github.com/3spC0d3x/mercury-discord-bot-base/actions/workflows/ci.yml)
-[![CodeQL](https://github.com/3spC0d3x/mercury-discord-bot-base/actions/workflows/codeql.yml/badge.svg)](https://github.com/3spC0d3x/mercury-discord-bot-base/actions/workflows/codeql.yml)
-[![Release](https://img.shields.io/github/v/release/3spC0d3x/mercury-discord-bot-base?color=a855f7)](https://github.com/3spC0d3x/mercury-discord-bot-base/releases)
-![Node](https://img.shields.io/badge/node-%E2%89%A520.6-339933?logo=node.js&logoColor=white)
-[![Licencia](https://img.shields.io/badge/licencia-MIT-f5e642)](LICENSE)
+[![CI](https://img.shields.io/github/actions/workflow/status/3spC0d3x/mercury-discord-bot-base/ci.yml?branch=main&label=TESTS&style=for-the-badge&labelColor=000000&color=2b2b2b)](https://github.com/3spC0d3x/mercury-discord-bot-base/actions/workflows/ci.yml)
+[![CodeQL](https://img.shields.io/github/actions/workflow/status/3spC0d3x/mercury-discord-bot-base/codeql.yml?branch=main&label=CODEQL&style=for-the-badge&labelColor=000000&color=2b2b2b)](https://github.com/3spC0d3x/mercury-discord-bot-base/actions/workflows/codeql.yml)
+[![Release](https://img.shields.io/github/v/release/3spC0d3x/mercury-discord-bot-base?color=2b2b2b&style=for-the-badge&labelColor=000000)](https://github.com/3spC0d3x/mercury-discord-bot-base/releases)
+![Node](https://img.shields.io/badge/node-%E2%89%A520.6-2b2b2b?logo=node.js&logoColor=ffffff&style=for-the-badge&labelColor=000000)
+[![Licencia](https://img.shields.io/badge/licencia-MIT-2b2b2b?style=for-the-badge&labelColor=000000)](LICENSE)
 
 [English](README.md) · **Español**
 
